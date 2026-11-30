@@ -88,7 +88,7 @@ Recorded by the `retired-page` skill on 2026-11-21. The site at `docs/` is now t
 - retired_date: 2026-11-21
 - retirement_reason: from the approved legacy video script, "Why it's stopping" chapter
 - youtube_playlist: PLD3ZryqTzRWY ("for the record", the legacy series), position 3. The site plays that position, so a re-cut is swapped in the playlist on YouTube with no repo change. Keep the playlist sorted manually; a new cut takes the old one's position.
-- youtube_id: T_oAHjqxSos ("Agentlink, for the record (2026)", 2:30; replaced YbWshl7B0PA, the 2:13 cut, on 2026-11-21). The site's fallback if the YouTube player script fails to load
+- youtube_id: yLFs35o54tk (the cut in position 3 on 2026-12-01; the site's fallback if the YouTube player script fails to load). Earlier: T_oAHjqxSos (deleted from YouTube by 2026-12-01; "Agentlink, for the record (2026)", 2:30; replaced YbWshl7B0PA, the 2:13 cut, on 2026-11-21).
 - poster: docs/imgs/legacy-poster.jpg
 - final_release: v0.7.0, 2026-11-21 (security release; supersedes v0.6.0, 2026-09-05)
 - secondary pages: three guides and the supported-tools reference are kept, each with a status banner
