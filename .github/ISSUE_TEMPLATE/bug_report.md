@@ -6,7 +6,7 @@ labels: bug
 assignees: ''
 ---
 
-<!-- Agentlink is retired and v0.7.0 is the final release. Bug reports are
+<!-- Agentlink is unsupported and v1.0.0 is the final release. Bug reports are
 read, but fixes are not guaranteed. Report security issues privately through
 the security advisory link instead of this form. -->
 

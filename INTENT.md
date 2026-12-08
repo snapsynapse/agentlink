@@ -2,7 +2,7 @@
 
 ## Status
 
-Retired 2026-11-21. v0.7.0 is the final release, and no further development is planned. Changes after retirement are limited to documentation and, at the maintainer's discretion, security fixes.
+Unsupported (repostatus.org) since 2026-11-21. v1.0.0, released 2026-12-08, is the final release: the v0.7.0 code declared stable, and no further development is planned. Changes after retirement are limited to documentation and, at the maintainer's discretion, security fixes.
 
 ## What this product is
 
@@ -56,6 +56,7 @@ The optional [repository standards declaration](repo-standards.yaml) records app
 
 ## Changelog
 
+- 2026-12-08: Released v1.0.0, the v0.7.0 code declared stable under Semantic Versioning. It had been used in production and distributed through Homebrew while still numbered 0.x. Status recorded as repostatus.org Unsupported.
 - 2026-11-21: Retired at v0.7.0. Project configs are confined to their repository (GHSA-jjf5-5jgx-hg9g), installing automatic triggers is retired, and invariant 11 records the trust boundary.
 - 2026-09-08: Added an optional standards declaration and context pointer; preserved current guide targets, native gates, exceptions, and unresolved adoption decisions.
 - 2026-09-01: Added deterministic topology, dry-run, registry-invariant, explicit-config, and documentation-parity contracts; cited Limited Edition Jonathan's nested symlink workaround without expanding Agentlink into content generation.

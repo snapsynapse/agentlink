@@ -2,10 +2,11 @@
 
 ## Status
 
-Agentlink is retired as of November 21, 2026. v0.7.0 is the final release.
+Agentlink stopped development on November 21, 2026. v1.0.0 is the final
+release: the v0.7.0 code, declared stable, with no functional changes.
 No further releases are planned, and fixes are not guaranteed. Earlier
 releases are retracted in `go.mod`, so `go install ...@latest` resolves to
-v0.7.0.
+v1.0.0.
 
 v0.7.0 fixes [GHSA-jjf5-5jgx-hg9g](https://github.com/snapsynapse/agentlink/security/advisories/GHSA-jjf5-5jgx-hg9g)
 (High): in 0.6.0 and earlier, a cloned repository's `.agentlink.yaml` could
@@ -15,8 +16,8 @@ create symlinks outside that repository.
 
 | Version | Supported |
 |---------|-----------|
-| 0.7.x   | Yes, 0.7.0 is the final release. |
-| < 0.7   | No. 0.6.0 and earlier have a vulnerability fixed in 0.7.0; upgrade. |
+| 1.0.x   | Yes, 1.0.0 is the final release. |
+| < 1.0   | No. 0.7.x has the same code as 1.0.0; upgrade. 0.6.0 and earlier have a vulnerability fixed in 0.7.0. |
 
 If you installed automatic triggers with an earlier release, remove them:
 `agentlink hooks remove --all`. See the README's Uninstall section.

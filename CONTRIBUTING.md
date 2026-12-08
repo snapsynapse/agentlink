@@ -1,6 +1,6 @@
 # Contributing
 
-Agentlink was retired on November 21, 2026, and v0.7.0 is the final release.
+Agentlink stopped development on November 21, 2026, and v1.0.0 is the final release.
 Pull requests, feature requests, and registry additions are not being
 accepted. Report security issues privately as described in
 [SECURITY.md](SECURITY.md).
@@ -42,7 +42,7 @@ dry runs.
 
 ## The tool registry
 
-The registry is frozen at v0.7.0. Entries live in `internal/registry/tools.go`.
+The registry is frozen at v1.0.0 (unchanged since v0.7.0). Entries live in `internal/registry/tools.go`.
 Each entry has:
 
 - `Name`: canonical display name

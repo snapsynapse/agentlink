@@ -119,7 +119,7 @@ func TestLandingPageBylineIncludesLastUpdatedDate(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	const want = "Last updated <time datetime=\"2026-11-21\">November 21, 2026</time>"
+	const want = "Last updated <time datetime=\"2026-12-08\">December 8, 2026</time>"
 	if !strings.Contains(string(data), want) {
 		t.Errorf("landing page byline missing %q", want)
 	}
@@ -230,32 +230,33 @@ func TestWebsiteConfigurationExamplesAreValidYAML(t *testing.T) {
 }
 
 func TestReleaseSurfacesUseCurrentVersion(t *testing.T) {
-	const version = "v0.7.0"
+	const version = "v1.0.0"
 	wants := map[string][]string{
-		"CHANGELOG.md": {"## [0.7.0] - 2026-11-21"},
-		"SECURITY.md":  {"| 0.7.x   | Yes"},
+		"CHANGELOG.md": {"## [1.0.0] - 2026-12-08", "## [0.7.0] - 2026-11-21"},
+		"SECURITY.md":  {"| 1.0.x   | Yes"},
 		"docs/index.html": {
-			"Agentlink v0.7.0",
-			"/releases/tag/v0.7.0",
-			"/releases/download/v0.7.0/agentlink-darwin-arm64",
+			"Agentlink v1.0.0",
+			"/releases/tag/v1.0.0",
+			"/releases/download/v1.0.0/agentlink-darwin-arm64",
 		},
-		"docs/llms.txt": {"Current release: v0.7.0."},
+		"docs/llms.txt": {"Current release: v1.0.0."},
 		"docs/.well-known/assistant-guide.txt": {
 			"guide-version: 1.2.5",
 			"go install github.com/snapsynapse/agentlink/cmd/agentlink@v0.7.0",
 			"/releases/download/v0.7.0/agentlink-darwin-arm64",
 		},
 		"docs/.well-known/assistant-guide-manifest.txt": {
-			"immutable-release-url: https://github.com/snapsynapse/agentlink/blob/v0.7.0/docs/.well-known/assistant-guide.txt",
+			"immutable-release-url: https://github.com/snapsynapse/agentlink/blob/v1.0.0/docs/.well-known/assistant-guide.txt",
 		},
 		"assistant-guide.txt": {
 			"guide-version: 1.2.5",
 			"applies-to: agentlink >=0.7.0",
 		},
 		"assistant-guide-manifest.txt": {
-			"immutable-release-url: https://github.com/snapsynapse/agentlink/blob/v0.7.0/docs/.well-known/assistant-guide.txt",
+			"immutable-release-url: https://github.com/snapsynapse/agentlink/blob/v1.0.0/docs/.well-known/assistant-guide.txt",
 		},
 		"RELEASE_NOTES-0.7.0.md": {"# Agentlink v0.7.0"},
+		"RELEASE_NOTES-1.0.0.md": {"# Agentlink v1.0.0"},
 	}
 
 	for path, required := range wants {

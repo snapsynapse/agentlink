@@ -2,8 +2,9 @@
 
 [![Checks](https://github.com/snapsynapse/agentlink/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/snapsynapse/agentlink/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Project Status: Unsupported – The project has reached a stable, usable state but the author(s) have ceased all work on it. A new maintainer may be desired.](https://www.repostatus.org/badges/latest/unsupported.svg)](https://www.repostatus.org/#unsupported)
 
-> **Status: retired.** Agentlink was retired on November 21, 2026, and v0.7.0 is the final release. Existing symlinks keep working without it. Automatic triggers installed by earlier releases keep running until you remove them; see [Uninstall](#uninstall). Releases up to v0.6.0 have a high-severity vulnerability, [GHSA-jjf5-5jgx-hg9g](https://github.com/snapsynapse/agentlink/security/advisories/GHSA-jjf5-5jgx-hg9g); upgrade to v0.7.0 or uninstall. The project record is at https://agentlink.run/.
+> **Status: [Unsupported](https://www.repostatus.org/#unsupported).** Agentlink stopped development on November 21, 2026. v1.0.0, released December 8, 2026, is the final release: the v0.7.0 code, declared stable under Semantic Versioning, with no functional changes. Existing symlinks keep working without it. Automatic triggers installed by earlier releases keep running until you remove them; see [Uninstall](#uninstall). Releases up to v0.6.0 have a high-severity vulnerability, [GHSA-jjf5-5jgx-hg9g](https://github.com/snapsynapse/agentlink/security/advisories/GHSA-jjf5-5jgx-hg9g); upgrade to v1.0.0 or uninstall. The project record is at https://agentlink.run/.
 
 [![Agentlink, for the record (2026): play the record video on agentlink.run](https://agentlink.run/imgs/legacy-poster.jpg)](https://agentlink.run/#record-video)
 
@@ -30,7 +31,7 @@ Agentlink publishes a GuideCheck Human-Verifiable Assistant Guide for bounded lo
 - AI posture: https://agentlink.run/.well-known/aiposture
 - Target conformance: GuideCheck Level 4, the highest guide-file level. Level 5 requires a conformant assistant runtime and is not claimed by this repository.
 
-The guide and manifest are tracked twice: review copies at repository root and byte-identical served copies under `docs/.well-known/`. CI rejects drift. The guide is anchored to the v0.7.0 release, and a DNS TXT record at `_assistant-guide.agentlink.run` carries the same SHA-256 as an independent channel; independent verification is required. Matching local copies alone do not establish Level 4.
+The guide and manifest are tracked twice: review copies at repository root and byte-identical served copies under `docs/.well-known/`. CI rejects drift. The guide is anchored to the v1.0.0 release (guide 1.2.5, unchanged; its install actions fetch v0.7.0, the same code), and a DNS TXT record at `_assistant-guide.agentlink.run` carries the same SHA-256 as an independent channel; independent verification is required. Matching local copies alone do not establish Level 4.
 Before asking an assistant to perform local Agentlink setup or verification work, verify the guide, read it in full, and approve proceeding under the reported level.
 
 The AI posture is likewise tracked as byte-identical root and served copies. It
@@ -138,13 +139,13 @@ Download the binary for your platform from the [latest release](https://github.c
 chmod +x agentlink-darwin-arm64 && mv agentlink-darwin-arm64 /usr/local/bin/agentlink
 ```
 
-Binaries: `darwin-arm64`, `darwin-amd64`, `linux-amd64`, `linux-arm64`. The v0.7.0 SHA-256 values, published here separately from the release:
+Binaries: `darwin-arm64`, `darwin-amd64`, `linux-amd64`, `linux-arm64`. The v1.0.0 SHA-256 values, published here separately from the release:
 
 ```text
-fd2933926a3398ae29b2f9dd3eecdeed8c40c8f9171471147af5d743651b3021  agentlink-darwin-arm64
-fde1c7a9d621112a6c2c3aa1225a9142853b577593b38bef5418626fa531efda  agentlink-darwin-amd64
-0910b2482d02cb0a724db784ff540ff0294e2c6be2e86737b1ae9cbca7cd948c  agentlink-linux-amd64
-f9741feeb4c9fc1dbeb7e7bf5588a4fdada8b0c36e4d02123783a0ccef2ef4db  agentlink-linux-arm64
+e7878ee3ca37b49f29be4a3fa7896e391a1ad01bc6549a83d194d28def4f99aa  agentlink-darwin-arm64
+7617a8d6312811c07720ef7dcc49afe0f2a6b5802730c7051244d6f3044b3093  agentlink-darwin-amd64
+d80dbef82f3e65417f137c72cc505f259cbe350a9cd68f7e83be17c219d0a003  agentlink-linux-amd64
+16ed2065f8aab39e49e8f905511432f6fb59b84567db2f283adcb117262f7cbb  agentlink-linux-arm64
 ```
 
 ### From source (requires Go 1.23+)
@@ -168,7 +169,7 @@ which agentlink
 export PATH="$HOME/go/bin:$PATH"
 ```
 
-Final release: **v0.7.0**. No further distribution channels are planned.
+Final release: **v1.0.0**. No further distribution channels are planned.
 
 ---
 
@@ -304,7 +305,7 @@ agentlink detect -v          # show global config paths and AGENTS.md support
 
 The [homepage support listing](https://agentlink.run/#supported-tools) is the complete registry reference, including operating systems, project and global paths, integration modes, vendor sources, and caveats. It is generated from `internal/registry/tools.go`; run `go run ./cmd/update-docs` after changing the registry.
 
-Version 0.7.0, the final release, confines project configs to their repository, retires `hooks install`, and makes `hooks remove` fully undo earlier installs. The registry is unchanged from 0.6.0.
+Version 0.7.0 confines project configs to their repository, retires `hooks install`, and makes `hooks remove` fully undo earlier installs. The registry is unchanged from 0.6.0. Version 1.0.0, the final release, declares that interface stable with no functional changes.
 
 Native readers need no alias. `detect --generate --prefer-native` reports configuration or import steps instead of writing vendor settings. Detection alone does not prove instruction loading.
 

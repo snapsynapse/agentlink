@@ -1,6 +1,6 @@
 # Release checklist
 
-Agentlink is retired, and v0.7.0 was the final release. This checklist is kept as the record and for an emergency security release only. Preparation and publication are separate authority boundaries.
+Agentlink is unsupported, and v1.0.0 was the final release. This checklist is kept as the record and for an emergency security release only. Preparation and publication are separate authority boundaries.
 
 ## Prepare
 

@@ -7,7 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-Post-release changes to the repository and site only. No new release is planned, and the shipped binary is unchanged.
+## [1.0.0] - 2026-12-08
+
+Final release. The v0.7.0 code, declared stable under Semantic Versioning. Agentlink had been used in production and distributed through Homebrew while still numbered 0.x; this release corrects the version number. No functional changes: the binaries differ from v0.7.0 only in the embedded version string and the Go toolchain used to build them.
+
+### Status
+
+- The project status is [Unsupported](https://www.repostatus.org/#unsupported) under repostatus.org: stable and usable, with all work ceased. The README carries the badge, and the site and `llms.txt` state it.
+- The Homebrew formula stays deprecated and pins v1.0.0.
+- Assistant guide 1.2.5 is unchanged, so its SHA-256 and DNS anchor stay valid. Its manifest is re-anchored to the v1.0.0 tag. The guide's install actions still fetch v0.7.0, which has the same code.
 
 ### Documentation
 
