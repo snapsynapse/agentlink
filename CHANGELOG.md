@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Documentation
 
+- The homepage transcript matches the v7 record video, which names v1.0.0 as the final release and counts 77 commits and nine releases.
 - The README and site publish the v1.0.0 SHA-256 values from the release's `SHA256SUMS.txt`. The values tagged with v1.0.0 came from a pre-release build whose embedded commit differed, so they did not match the published binaries.
 
 ## [1.0.0] - 2026-12-08
@@ -24,7 +25,7 @@ Final release. The v0.7.0 code, declared stable under Semantic Versioning. Agent
 ### Documentation
 
 - The README embeds the record video, links advisory GHSA-jjf5-5jgx-hg9g, and describes automatic triggers, the registry, and contributions as retired.
-- The record video is the final cut (2:30, YouTube T_oAHjqxSos), with its transcript and poster; it replaces the first cut, recorded before v0.7.0. The homepage transcript sits directly under the record video. The site, `llms.txt`, guides, and reference page name v0.7.0 as the final release.
+- The record video is the final cut (2:30, YouTube T_oAHjqxSos), with its transcript and poster; it replaces the first cut, recorded before v0.7.0. The homepage transcript sits directly under the record video. The site, `llms.txt`, guides, and reference page name v1.0.0 as the final release.
 - The record video plays position 3 of the "for the record" series playlist on YouTube, so a re-cut is swapped there without changing this repository. The site falls back to yLFs35o54tk, the cut in that slot on 2026-12-01, if YouTube's player script does not load. The README links the video on the site rather than on YouTube.
 - `CONTRIBUTING.md`, `INTENT.md`, `SECURITY.md`, `RELEASE_CHECKLIST.md`, and the issue and pull request templates state that the project is retired. The feature-request and new-tool issue templates are removed.
 
