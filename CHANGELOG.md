@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Documentation
+
+- The README and site publish the v1.0.0 SHA-256 values from the release's `SHA256SUMS.txt`. The values tagged with v1.0.0 came from a pre-release build whose embedded commit differed, so they did not match the published binaries.
+
 ## [1.0.0] - 2026-12-08
 
 Final release. The v0.7.0 code, declared stable under Semantic Versioning. Agentlink had been used in production and distributed through Homebrew while still numbered 0.x; this release corrects the version number. No functional changes: the binaries differ from v0.7.0 only in the embedded version string and the Go toolchain used to build them.
